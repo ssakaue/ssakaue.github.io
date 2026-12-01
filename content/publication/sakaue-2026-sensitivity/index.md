@@ -5,10 +5,11 @@ authors:
 - Kaito Fujii
 - Soh Kumabe
 - Yuichi Yoshida
-date: '2026-07-29'
+date: '2027-02-16'
+publishDate: '2026-12-01'
 publication_types:
-- preprint
-publication: '*arXiv [cs.GT]*'
+- paper-conference
+publication: '*AAAI Conference on Artificial Intelligence (AAAI)*, to appear'
 
 links:
 #- name: Paper
